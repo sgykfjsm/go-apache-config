@@ -1,3 +1,7 @@
+// Portions adapted for Go from Stackify's ApacheConfigParserTest.java.
+// Upstream portions: Copyright 2013 Stackify, Apache License 2.0 (see LICENSE-APACHE).
+// Original Go contributions: MIT License (see LICENSE-MIT).
+
 package go_apache_config
 
 import (
